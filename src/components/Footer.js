@@ -83,7 +83,7 @@ const Footer = () => {
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-10 h-10 bg-dark-800 hover:bg-primary-600 rounded-lg flex items-center justify-center text-gray-400 hover:text-white transition-all duration-200 hover:scale-110"
+                  className="w-10 h-10 bg-dark-800 hover:bg-primary-600 rounded-lg flex items-center justify-center text-gray-400 hover:text-white"
                   aria-label={`Follow us on ${social.name}`}
                 >
                   {social.icon}
@@ -102,13 +102,13 @@ const Footer = () => {
             </div>
             
             <div className="flex items-center space-x-6 text-sm text-gray-400">
-              <a href="#privacy" className="hover:text-primary-400 transition-colors duration-200">
+              <a href="#privacy" className="hover:text-primary-400">
                 Privacy Policy
               </a>
-              <a href="#terms" className="hover:text-primary-400 transition-colors duration-200">
+              <a href="#terms" className="hover:text-primary-400">
                 Terms of Service
               </a>
-              <a href="#contact" className="hover:text-primary-400 transition-colors duration-200">
+              <a href="#contact" className="hover:text-primary-400">
                 Contact
               </a>
             </div>

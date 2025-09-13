@@ -100,43 +100,43 @@ const About = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-24 items-stretch mb-16">
           {/* Event Details */}
           <div className="order-1 lg:order-1">
-            <div className="card h-full hover:border-neon-blue/80 hover:shadow-2xl hover:shadow-neon-blue/30 transition-all duration-300 group">
-              <h3 className="text-4xl font-bold text-neon-blue mb-6 group-hover:text-neon-blue group-hover:drop-shadow-lg group-hover:drop-shadow-neon-blue/50 transition-all duration-300">Event Details</h3>
+            <div className="card h-full group">
+              <h3 className="text-4xl font-bold text-neon-blue mb-6">Event Details</h3>
               <div className="space-y-6">
                 <div className="flex items-center space-x-6">
-                  <div className="w-16 h-16 bg-neon-pink/20 rounded-lg flex items-center justify-center neon-glow-pink group-hover:bg-neon-pink/40 group-hover:scale-110 group-hover:shadow-lg group-hover:shadow-neon-pink/50 transition-all duration-300">
-                    <svg className="w-8 h-8 text-neon-pink group-hover:text-white transition-colors duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <div className="w-16 h-16 bg-neon-pink/20 rounded-lg flex items-center justify-center neon-glow-pink">
+                    <svg className="w-8 h-8 text-neon-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
                     </svg>
                   </div>
                   <div>
-                    <div className="font-semibold text-dark-100 text-xl group-hover:text-neon-pink transition-colors duration-300">Date</div>
-                    <div className="text-dark-200 text-xl group-hover:text-white transition-colors duration-300">15 October 2025</div>
+                    <div className="font-semibold text-dark-100 text-xl">Date</div>
+                    <div className="text-dark-200 text-xl">15 October 2025</div>
                   </div>
                 </div>
                 
                 <div className="flex items-center space-x-6">
-                  <div className="w-16 h-16 bg-neon-green/20 rounded-lg flex items-center justify-center neon-glow-green group-hover:bg-neon-green/40 group-hover:scale-110 group-hover:shadow-lg group-hover:shadow-neon-green/50 transition-all duration-300">
-                    <svg className="w-8 h-8 text-neon-green group-hover:text-white transition-colors duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <div className="w-16 h-16 bg-neon-green/20 rounded-lg flex items-center justify-center neon-glow-green">
+                    <svg className="w-8 h-8 text-neon-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
                   </div>
                   <div>
-                    <div className="font-semibold text-dark-100 text-xl group-hover:text-neon-green transition-colors duration-300">Time</div>
-                    <div className="text-dark-500 text-xl group-hover:text-white transition-colors duration-300">To Be Announced</div>
+                    <div className="font-semibold text-dark-100 text-xl">Time</div>
+                    <div className="text-dark-500 text-xl">To Be Announced</div>
                   </div>
                 </div>
                 
                 <div className="flex items-center space-x-6">
-                  <div className="w-16 h-16 bg-neon-blue/20 rounded-lg flex items-center justify-center neon-glow group-hover:bg-neon-blue/40 group-hover:scale-110 group-hover:shadow-lg group-hover:shadow-neon-blue/50 transition-all duration-300">
-                    <svg className="w-8 h-8 text-neon-blue group-hover:text-white transition-colors duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <div className="w-16 h-16 bg-neon-blue/20 rounded-lg flex items-center justify-center neon-glow">
+                    <svg className="w-8 h-8 text-neon-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                     </svg>
                   </div>
                   <div>
-                    <div className="font-semibold text-dark-100 text-xl group-hover:text-neon-blue transition-colors duration-300">Venue</div>
-                    <div className="text-dark-200 text-xl group-hover:text-white transition-colors duration-300">Kanpur Institute of Technology</div>
+                    <div className="font-semibold text-dark-100 text-xl">Venue</div>
+                    <div className="text-dark-200 text-xl">Kanpur Institute of Technology</div>
                   </div>
                 </div>
               </div>
@@ -145,16 +145,16 @@ const About = () => {
 
           {/* Description */}
           <div className="order-2 lg:order-2">
-            <div className="card h-full hover:border-neon-green/80 hover:shadow-2xl hover:shadow-neon-green/30 transition-all duration-300 group">
-              <h3 className="text-4xl font-bold text-neon-green mb-6 group-hover:text-neon-green group-hover:drop-shadow-lg group-hover:drop-shadow-neon-green/50 transition-all duration-300">What is Aviothic 2.0?</h3>
+            <div className="card h-full group">
+              <h3 className="text-4xl font-bold text-neon-green mb-6">What is Aviothic 2.0?</h3>
               <div className="space-y-6">
-                <p className="text-dark-100 leading-relaxed text-xl group-hover:text-white transition-colors duration-300">
+                <p className="text-dark-100 leading-relaxed text-xl">
                 🚀 Get ready for an electrifying 6-hour coding marathon, powered by the visionary Initiatives by Cyber Shristi!
                 </p>
-                <p className="text-dark-100 leading-relaxed text-xl group-hover:text-white transition-colors duration-300">
+                <p className="text-dark-100 leading-relaxed text-xl">
                 💻 Code, Create, and Collaborate with fellow innovators in a fast-paced, high-energy environment.
                 </p>
-                <p className="text-dark-100 leading-relaxed text-xl group-hover:text-white transition-colors duration-300">
+                <p className="text-dark-100 leading-relaxed text-xl">
                 🏆 This is your chance to showcase skills, solve problems, learn, and compete for exciting prizes 🎖 and recognition 🌐.
                 </p>
               </div>
@@ -186,14 +186,14 @@ const About = () => {
               <img
                 src={historyImages[currentImage].src}
                 alt={historyImages[currentImage].alt}
-                className="w-full h-64 md:h-80 object-cover transition-transform duration-300 ease-out"
+                className="w-full h-64 md:h-80 object-cover"
                 style={{ transform: `translateX(${dragOffset}px)` }}
               />
               
               {/* Navigation Arrows */}
               <button
                 onClick={prevImage}
-                className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-dark-900/80 hover:bg-dark-900 text-white p-2 rounded-full transition-all duration-200 hover:scale-110"
+                className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-dark-900/80 hover:bg-dark-900 text-white p-2 rounded-full"
                 aria-label="Previous image"
               >
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -203,7 +203,7 @@ const About = () => {
               
               <button
                 onClick={nextImage}
-                className="absolute right-4 top-1/2 transform -translate-y-1/2 bg-dark-900/80 hover:bg-dark-900 text-white p-2 rounded-full transition-all duration-200 hover:scale-110"
+                className="absolute right-4 top-1/2 transform -translate-y-1/2 bg-dark-900/80 hover:bg-dark-900 text-white p-2 rounded-full"
                 aria-label="Next image"
               >
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -220,10 +220,10 @@ const About = () => {
               <button
                 key={index}
                 onClick={() => setCurrentImage(index)}
-                className={`w-3 h-3 rounded-full transition-all duration-200 ${
+                className={`w-3 h-3 rounded-full ${
                   index === currentImage 
-                    ? 'bg-neon-blue scale-125 neon-glow' 
-                    : 'bg-dark-600 hover:bg-neon-green'
+                    ? 'bg-neon-blue neon-glow' 
+                    : 'bg-dark-600'
                 }`}
                 aria-label={`Go to image ${index + 1}`}
               />

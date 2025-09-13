@@ -58,10 +58,9 @@ const Registration = () => {
               rel="noopener noreferrer"
               className="relative inline-block"
             >
-              <div className="relative bg-gray-800 text-white text-lg px-8 py-4 rounded-full font-semibold border-2 border-neon-blue animate-pulse"
+              <div className="relative bg-gray-800 text-white text-lg px-8 py-4 rounded-full font-semibold border-2 border-neon-blue"
                    style={{
-                     boxShadow: '0 0 20px rgba(0, 194, 255, 0.6), 0 0 40px rgba(0, 194, 255, 0.4), 0 0 60px rgba(0, 194, 255, 0.2)',
-                     animation: 'pulse 2s infinite'
+                     boxShadow: '0 0 20px rgba(0, 194, 255, 0.6), 0 0 40px rgba(0, 194, 255, 0.4), 0 0 60px rgba(0, 194, 255, 0.2)'
                    }}>
                 Register Now
                 <svg className="w-4 h-4 inline-block ml-2" fill="currentColor" viewBox="0 0 24 24">
@@ -69,7 +68,7 @@ const Registration = () => {
                 </svg>
               </div>
               {/* Pulsing outline effect */}
-              <div className="absolute inset-0 rounded-full border-2 border-neon-blue animate-ping opacity-75"
+              <div className="absolute inset-0 rounded-full border-2 border-neon-blue opacity-75"
                    style={{
                      boxShadow: '0 0 20px rgba(0, 194, 255, 0.8), 0 0 40px rgba(0, 194, 255, 0.6), 0 0 60px rgba(0, 194, 255, 0.4)'
                    }}></div>

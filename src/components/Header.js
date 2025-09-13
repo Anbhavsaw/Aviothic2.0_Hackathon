@@ -30,12 +30,14 @@ const Header = () => {
       element.scrollIntoView({ behavior: 'smooth' });
     }
     setIsMenuOpen(false);
+    // ensure any menu-open body class is removed when user navigates
+    try { document.body.classList.remove('menu-open'); } catch(e) {}
   };
 
   return (
-    <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+    <header className={`fixed top-0 left-0 right-0 z-50 ${
       isScrolled 
-        ? 'bg-dark-900/95 backdrop-blur-md border-b border-neon-green/30' 
+        ? 'bg-dark-900/95 border-b border-neon-green/30' 
         : 'bg-transparent'
     }`}>
       <nav className="container-custom">
@@ -60,7 +62,7 @@ const Header = () => {
               <button
                 key={item.name}
                 onClick={() => scrollToSection(item.href)}
-                className="text-dark-200 hover:text-neon-green transition-colors duration-200 font-medium text-xl"
+                className="text-dark-200 hover:text-neon-green font-medium text-xl"
               >
                 {item.name}
               </button>
@@ -69,14 +71,13 @@ const Header = () => {
               href="https://docs.google.com/forms/d/e/1FAIpQLSef8wEiBN0mDfrDJo4vEhiU4jvYTXU6yKFNFtGV_4rKs86gAA/viewform"
               target="_blank"
               rel="noopener noreferrer"
-              className="relative inline-block group"
+              className="relative inline-block"
             >
-              <div className="relative bg-gradient-to-r from-blue-600 via-blue-700 to-blue-800 text-white text-xl px-8 py-4 rounded-full font-semibold overflow-hidden transition-all duration-300 group-hover:scale-105 group-hover:shadow-lg"
+              <div className="relative bg-gradient-to-r from-blue-600 via-blue-700 to-blue-800 text-white text-xl px-8 py-4 rounded-full font-semibold overflow-hidden"
                    style={{
                      background: 'linear-gradient(135deg, #1e40af 0%, #1e3a8a 50%, #1e3a8a 100%)',
                      boxShadow: '0 4px 15px rgba(30, 64, 175, 0.3)'
                    }}>
-                <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
                 <span className="relative z-10">Register</span>
               </div>
             </a>
@@ -84,9 +85,18 @@ const Header = () => {
 
           {/* Mobile menu button */}
           <div className="lg:hidden">
-            <button
-              onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="text-dark-200 hover:text-neon-green transition-colors duration-200 text-xl"
+              <button
+              onClick={() => {
+                setIsMenuOpen(prev => {
+                  const next = !prev;
+                  try {
+                    if (next) document.body.classList.add('menu-open');
+                    else document.body.classList.remove('menu-open');
+                  } catch (e) {}
+                  return next;
+                });
+              }}
+              className="text-dark-200 hover:text-neon-green text-xl"
               aria-label="Toggle menu"
             >
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -103,12 +113,12 @@ const Header = () => {
         {/* Mobile Navigation */}
         {isMenuOpen && (
           <div className="lg:hidden">
-            <div className="px-2 pt-2 pb-3 space-y-1 bg-dark-900/95 backdrop-blur-md border-t border-neon-green/30">
+            <div className="px-2 pt-2 pb-3 space-y-1 bg-dark-900/95 border-t border-neon-green/30">
               {navItems.map((item) => (
                 <button
                   key={item.name}
                   onClick={() => scrollToSection(item.href)}
-                  className="block w-full text-left px-3 py-2 text-dark-200 hover:text-neon-green hover:bg-dark-800/50 rounded-md transition-colors duration-200 text-xl"
+                  className="block w-full text-left px-3 py-2 text-dark-200 hover:text-neon-green hover:bg-dark-800/50 rounded-md text-xl"
                 >
                   {item.name}
                 </button>
@@ -119,12 +129,10 @@ const Header = () => {
                 rel="noopener noreferrer"
                 className="block w-full text-center mt-4 group"
               >
-                <div className="relative bg-gradient-to-r from-blue-600 via-blue-700 to-blue-800 text-white text-xl px-8 py-4 rounded-full font-semibold overflow-hidden transition-all duration-300 group-hover:scale-105 group-hover:shadow-lg"
+                <div className="relative bg-gradient-to-r from-blue-600 via-blue-700 to-blue-800 text-white text-xl px-8 py-4 rounded-full font-semibold overflow-hidden"
                      style={{
-                       background: 'linear-gradient(135deg, #1e40af 0%, #1e3a8a 50%, #1e3a8a 100%)',
-                       boxShadow: '0 4px 15px rgba(30, 64, 175, 0.3)'
+                       background: 'linear-gradient(135deg, #1e40af 0%, #1e3a8a 50%, #1e3a8a 100%)'
                      }}>
-                  <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
                   <span className="relative z-10">Register</span>
                 </div>
               </a>

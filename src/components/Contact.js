@@ -38,10 +38,7 @@ const Contact = () => {
                 <span className="text-3xl">{contact.icon}</span>
               </div>
               <h3 className="text-xl font-bold text-white mb-2">{contact.title}</h3>
-              <a
-                href={contact.link}
-                className="text-primary-400 hover:text-primary-300 transition-colors duration-200 text-lg font-medium break-words"
-              >
+              <a href={contact.link} className="text-primary-400 hover:text-primary-300 text-lg font-medium break-words">
                 {contact.value}
               </a>
             </div>

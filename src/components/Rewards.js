@@ -59,28 +59,28 @@ const Rewards = () => {
             {rewards.map((reward, index) => (
               <div
                 key={reward.title}
-                className="min-w-[85%] sm:min-w-[70%] snap-start bg-gradient-to-br from-gray-800/50 to-gray-900/50 backdrop-blur-sm rounded-xl p-6 shadow-xl border border-cyan-500/20 hover:border-cyan-400/40 transition-colors duration-200 group relative"
+                className="min-w-[85%] sm:min-w-[70%] snap-start bg-gradient-to-br from-gray-800/50 to-gray-900/50 backdrop-blur-sm rounded-xl p-6 shadow-xl border border-cyan-500/20 group relative"
               >
                 <div className="text-center">
                   {/* Icon */}
-                  <div className={`w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-r ${reward.color} flex items-center justify-center text-3xl group-hover:scale-110 transition-transform duration-200`}>
+                  <div className={`w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-r ${reward.color} flex items-center justify-center text-3xl`}>
                     {reward.icon}
                   </div>
                   
                   {/* Title */}
-                  <h3 className="text-xl font-bold text-cyan-100 mb-2 group-hover:text-cyan-50 transition-colors duration-200">
+                  <h3 className="text-xl font-bold text-cyan-100 mb-2">
                     {reward.title}
                   </h3>
                   
                   {/* Amount (if applicable) */}
                   {reward.amount && (
-                    <div className="text-2xl font-bold text-cyan-300 mb-3 group-hover:text-cyan-200 transition-colors duration-200">
+                    <div className="text-2xl font-bold text-cyan-300 mb-3">
                       {reward.amount}
                     </div>
                   )}
                   
                   {/* Description */}
-                  <p className="text-blue-200 text-sm leading-relaxed group-hover:text-blue-100 transition-colors duration-200">
+                  <p className="text-blue-200 text-sm leading-relaxed">
                     {reward.description}
                   </p>
                 </div>
@@ -95,16 +95,15 @@ const Rewards = () => {
           {rewards.map((reward, index) => (
             <div
               key={reward.title}
-              className="card group hover:scale-105 transition-all duration-300 text-center"
-              style={{ animationDelay: `${index * 0.1}s` }}
+              className="card text-center"
             >
               {/* Icon */}
-              <div className={`w-16 h-16 mx-auto mb-6 rounded-2xl bg-gradient-to-r ${reward.color} flex items-center justify-center text-3xl group-hover:scale-110 transition-transform duration-300`}>
+              <div className={`w-16 h-16 mx-auto mb-6 rounded-2xl bg-gradient-to-r ${reward.color} flex items-center justify-center text-3xl`}>
                 {reward.icon}
               </div>
               
               {/* Title */}
-              <h3 className="text-xl font-bold text-white mb-2 group-hover:text-primary-400 transition-colors duration-300">
+              <h3 className="text-xl font-bold text-white mb-2">
                 {reward.title}
               </h3>
               
@@ -116,7 +115,7 @@ const Rewards = () => {
               )}
               
               {/* Description */}
-              <p className="text-gray-400 mb-4 group-hover:text-gray-300 transition-colors duration-300">
+              <p className="text-gray-400 mb-4">
                 {reward.description}
               </p>
             </div>
